@@ -19,7 +19,7 @@ def init_sentry() -> None:
         environment=os.getenv("SENTRY_ENVIRONMENT", "development"),
         traces_sample_rate=float(os.getenv("SENTRY_TRACES_SAMPLE_RATE", "0.0")),
         integrations=[
-            StarletteIntegration(transaction_style="endpoint"),
-            FastApiIntegration(transaction_style="endpoint"),
+            StarletteIntegration(),
+            FastApiIntegration(),
         ],
     )
