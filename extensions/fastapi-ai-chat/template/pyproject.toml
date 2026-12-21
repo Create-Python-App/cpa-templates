@@ -1,4 +1,4 @@
 [project]
 dependencies = [
-  "langchain-core>=1.9.1",
+  "langchain-core>=1.9.5",
 ]
