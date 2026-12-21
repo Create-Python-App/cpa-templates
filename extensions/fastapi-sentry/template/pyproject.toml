@@ -1,4 +1,4 @@
 [project]
 dependencies = [
-  "sentry-sdk[fastapi]>=3.0.2",
+  "sentry-sdk[fastapi]>=3.1.0",
 ]
